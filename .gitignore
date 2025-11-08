@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# python artifacts
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/

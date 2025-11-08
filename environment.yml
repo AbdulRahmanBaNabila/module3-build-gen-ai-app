@@ -1,0 +1,14 @@
+name: module3-build-gen-ai-apps
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - flask==3.0.3
+      - python-dotenv==1.0.1
+      - pydantic==2.9.2
+      - langchain==0.2.16
+      - langchain-ibm==0.2.2
+      - ibm-watsonx-ai==1.2.19
+      - langchain-core==0.2.39
